@@ -1,0 +1,105 @@
+# MainWindow base
+QMainWindow {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+}
+
+# Settings Control Panel
+QWidget {
+    background-color: #181825;
+    color: #cdd6f4;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 13px;
+}
+
+# GroupBoxes
+QGroupBox {
+    border: 1px solid #313244;
+    border-radius: 6px;
+    margin-top: 2ex;
+    font-weight: bold;
+    color: #89b4fa;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top center;
+    padding: 0 5px;
+}
+
+# Labels
+QLabel {
+    color: #bac2de;
+}
+
+# Sliders
+QSlider::groove:horizontal {
+    border: 1px solid #313244;
+    height: 6px;
+    background: #1e1e2e;
+    border-radius: 3px;
+}
+
+QSlider::sub-page:horizontal {
+    background: #89b4fa;
+    border-radius: 3px;
+}
+
+QSlider::handle:horizontal {
+    background: #cdd6f4;
+    border: 1px solid #313244;
+    width: 14px;
+    margin: -4px 0;
+    border-radius: 7px;
+}
+
+# Textboxes and Dropdowns
+QLineEdit, QComboBox {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    border: 1px solid #313244;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+QLineEdit:focus, QComboBox:focus {
+    border: 1px solid #89b4fa;
+}
+
+# Buttons
+QPushButton {
+    background-color: #313244;
+    color: #cdd6f4;
+    border: None;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #45475a;
+}
+
+QPushButton:pressed {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+}
+
+# Checkboxes
+QCheckBox {
+    spacing: 8px;
+    color: #bac2de;
+}
+
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+    border: 1px solid #313244;
+    background-color: #1e1e2e;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #89b4fa;
+    border: 1px solid #89b4fa;
+}
